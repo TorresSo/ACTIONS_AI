@@ -1,0 +1,10 @@
+date,indicator,value,frequency,country,source
+2025-12-31,interest_rate,3.64,monthly,US,FRED
+2026-01-31,interest_rate,3.64,monthly,US,FRED
+2025-12-31,inflation_yoy,2.4,monthly,US,BLS
+2026-01-31,inflation_yoy,2.5,monthly,US,BLS
+2025-12-31,breakeven_5y,2.26,monthly,US,FRED
+2026-01-31,breakeven_5y,2.53,monthly,US,FRED
+2025-12-31,dollar_index_broad,119.75,monthly,US,FRED
+2026-01-31,dollar_index_broad,117.90,monthly,US,FRED
+2025-12-31,m2_yoy,0.398,monthly,US,FRED
