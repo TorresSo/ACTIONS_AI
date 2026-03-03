@@ -37,17 +37,3 @@ def imprimir_reporte_final(matriz_decision, activo_nombre="Activo Desconocido"):
     print("="*50 + "\n")
 
 
-# ---------------------------------------------------------
-# Bloque de prueba (solo se ejecuta si corres este archivo solo)
-if __name__ == "__main__":
-    # Simulamos un diccionario falso que vendría del decision_maker
-    diccionario_prueba = {
-        "precio_evaluado": 45200.50,
-        "horizonte_inversor": "LARGO PLAZO",
-        "perfil_riesgo": "MODERADO",
-        "sugerencia_cognitiva": "ESPERAR RETROCESO (CAUTELA)",
-        "fundamento_tecnico": "Cuidado con el sesgo emocional (FOMO). El precio está muy por encima de su media móvil, lo que indica un movimiento demasiado acelerado.",
-        "riesgos_explicitos": "Alto riesgo de corrección natural por toma de ganancias de otros inversores."
-    }
-    
-    imprimir_reporte_final(diccionario_prueba, "Bitcoin (BTC)")

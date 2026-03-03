@@ -55,29 +55,3 @@ def generar_asistencia_cognitiva(diagnostico_tecnico, horizonte="largo_plazo", p
     return matriz_decision
 
 
-# ---------------------------------------------------------
-# Bloque de prueba (solo se ejecuta si corres este archivo solo)
-if __name__ == "__main__":
-    import sys
-    import os
-    
-    # Agregamos la raíz del proyecto al path para que pueda importar la carpeta core y data
-    directorio_raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    sys.path.append(directorio_raiz)
-    
-    from data.loader import cargar_market_data
-    from core.technical import evaluar_estado_tecnico
-
-    print("1. Extrayendo datos...")
-    df_mercado = cargar_market_data()
-    
-    print("2. Calculando timing técnico...")
-    diagnostico_tec = evaluar_estado_tecnico(df_mercado)
-    
-    print("3. Generando Asistencia Cognitiva (Largo Plazo)...\n")
-    reporte = generar_asistencia_cognitiva(diagnostico_tec, horizonte="largo_plazo")
-    
-    print("===== REPORTE DEL ASISTENTE =====")
-    print(f"Sugerencia: {reporte['sugerencia_cognitiva']}")
-    print(f"Por qué: {reporte['fundamento_tecnico']}")
-    print(f"Riesgos a considerar: {reporte['riesgos_explicitos']}")

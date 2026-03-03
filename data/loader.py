@@ -49,6 +49,3 @@ def probar_carga():
     macro = cargar_macro_data()
     print(macro.head()) # Muestra las primeras 5 filas
 
-# Este bloque hace que la prueba solo corra si ejecutas este archivo directamente
-if __name__ == "__main__":
-    probar_carga()

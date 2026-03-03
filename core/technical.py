@@ -54,20 +54,3 @@ def evaluar_estado_tecnico(df_market):
     return diagnostico
 
 # ---------------------------------------------------------
-# Bloque de prueba (solo se ejecuta si corres este archivo solo)
-if __name__ == "__main__":
-    # Importamos el loader para probar que se conecten bien
-    import sys
-    import os
-    # Agregamos la ruta para que encuentre la carpeta data
-    sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-    from data.loader import cargar_market_data
-    
-    print("Iniciando Motor Técnico...")
-    df_prueba = cargar_market_data()
-    resultado = evaluar_estado_tecnico(df_prueba)
-    
-    print("\n--- DIAGNÓSTICO TÉCNICO DE HOY ---")
-    print(f"Precio Actual: ${resultado['precio_actual']}")
-    print(f"Distancia a Media: {resultado['distancia_a_media']}%")
-    print(f"Veredicto: {resultado['estado_timing'].upper()}")
